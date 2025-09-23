@@ -331,5 +331,14 @@ h2 {
 {
     margin-left: 1.5rem;
     margin-top: 1.5rem;
-    background-color: #232323;
+    
+}
+#bittu_bhai
+{
+    opacity: 0.5;
+    transition: 1s;
+}
+#bittu_bhai:hover
+{
+     opacity: 1;
 }
